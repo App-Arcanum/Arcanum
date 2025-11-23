@@ -23,7 +23,7 @@ username = None
 priv_key = None
 
 # Servidor Firebase on s'envien els misatges
-FIREBASE_URL = "https://chatapp-91a1d-default-rtdb.europe-west1.firebasedatabase.app/"
+FIREBASE_URL = " URL del Servidor "
 
 
 
@@ -400,4 +400,5 @@ def main():
     program()
 
 if __name__ == "__main__":
+
     main()
