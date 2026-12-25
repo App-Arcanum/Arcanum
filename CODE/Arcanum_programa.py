@@ -25,7 +25,7 @@ import carrgar_logo
 
 
 # Servidor Firebase
-FIREBASE_URL = "https://chatapp-91a1d-default-rtdb.europe-west1.firebasedatabase.app/"
+FIREBASE_URL = "URL del Server"
 
 # Variables globales
 lastIdRecibed = 0
